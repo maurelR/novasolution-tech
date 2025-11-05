@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/admin/
+
+Sitemap: https://novasolution-tech.web.app/sitemap.xml

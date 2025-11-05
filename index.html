@@ -1,164 +1,274 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr-FR" itemscope itemtype="https://schema.org/Organization">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NovaSolution - Digitalisation et Transformation Numérique</title>
-    <meta name="description" content="NovaSolution digitalise votre entreprise. Développement web et mobile, automatisation, marketing digital. Contactez-nous au (+237) 698 42 36 62">
-    <meta name="keywords" content="digitalisation, développement web, application mobile, automatisation, marketing digital, Cameroun, Douala, création de site web, NovaSolution, novasolution-tech, novasolution-tech Douala">
+    
+    <!-- Title SEO Optimisé -->
+    <title>novasolution-tech | Digitalisation Entreprise & Transformation Numérique Cameroun</title>
+    
+    <!-- Meta Description Optimisée -->
+    <meta name="description" content="novasolution-tech : Expert en digitalisation d'entreprise au Cameroun. Développement web, applications mobiles, automatisation processus et marketing digital. Contact: (+237) 698 42 36 62">
+    
+    <!-- Keywords stratégiques -->
+    <meta name="keywords" content="digitalisation entreprise, transformation numérique, développement web Cameroun, application mobile Douala, automatisation processus, marketing digital, conseil digital, création site web, solution gestion entreprise">
+    
+    <!-- Auteur et Copyright -->
+    <meta name="author" content="novasolution-tech">
+    <meta name="copyright" content="novasolution-tech">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://novasolution-tech.web.app">
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://novasolution-tech.web.app/">
-    <meta property="og:title" content="NovaSolution - Digitalisation et Transformation Numérique">
-    <meta property="og:description" content="Transformez vos idées en solutions digitales avec NovaSolution">
-    <meta property="og:image" content="assets/images/og-image.jpg">
+    <meta property="og:title" content="novasolution-tech | Digitalisation Entreprise & Transformation Numérique Cameroun">
+    <meta property="og:description" content="Expert en digitalisation d'entreprise au Cameroun. Développement web, applications mobiles, automatisation processus et marketing digital.">
+    <meta property="og:image" content="https://novasolution-tech.web.app/assets/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="novasolution-tech">
     
-    <!-- Twitter -->
+    <!-- Twitter Card -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://novasolution-tech.web.app/">
-    <meta property="twitter:title" content="NovaSolution - Digitalisation et Transformation Numérique">
-    <meta property="twitter:description" content="Transformez vos idées en solutions digitales avec NovaSolution">
-    <meta property="twitter:image" content="assets/images/twitter-image.jpg">
+    <meta property="twitter:title" content="novasolution-tech | Digitalisation Entreprise Cameroun">
+    <meta property="twitter:description" content="Expert en digitalisation d'entreprise au Cameroun. Développement web, applications mobiles, automatisation processus.">
+    <meta property="twitter:image" content="https://novasolution-tech.web.app/assets/images/twitter-image.jpg">
     
-    <!-- Polices Google -->
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "novasolution-tech",
+        "alternateName": "NovaSolution-tech",
+        "url": "https://novasolution-tech.web.app",
+        "logo": "https://novasolution-tech.web.app/assets/images/logo.png",
+        "description": "Expert en digitalisation et transformation numérique des entreprises au Cameroun",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "CM",
+            "addressLocality": "Cameroun"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+237-698-42-36-62",
+            "contactType": "customer service",
+            "email": "novasolution-techtech5@gmail.com",
+            "availableLanguage": ["French", "English"]
+        },
+        "sameAs": [],
+        "areaServed": "CM",
+        "serviceArea": {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+                "@type": "GeoCoordinates",
+                "latitude": 4.0511,
+                "longitude": 9.7679
+            },
+            "geoRadius": "500000"
+        },
+        "services": [
+            "Développement Web & Mobile",
+            "Automatisation des Processus", 
+            "Solutions de Gestion",
+            "Marketing Digital",
+            "Conseil en Transformation Numérique"
+        ]
+    }
+    </script>
+
+    <!-- Polices Google avec preload -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Raleway:wght@300;400;500;600&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
     
-    <!-- Favicon -->
+    <!-- Favicon et Apple Touch Icon -->
     <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    
     
     <!-- CSS -->
     <link rel="stylesheet" href="styles.css">
+    
+    <!-- Preload des images critiques -->
+    
+    <link rel="preload" href="assets/images/logo.png" as="image">
 </head>
-<body>
+<body itemscope itemtype="https://schema.org/WebPage">
+    <!-- Skip to main content pour accessibilité -->
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
     <!-- Header/Hero Section -->
-    <header class="hero">
+    <header class="hero" role="banner" itemprop="mainEntity" itemscope itemtype="https://schema.org/WPHeader">
         <div class="container">
-            <nav class="navbar">
+            <nav class="navbar" aria-label="Navigation principale">
                 <div class="nav-brand">
-                    <!-- REMPLACER PAR VOTRE LOGO -->
-                    <img src="assets/images/logo.png" alt="NovaSolution" class="logo">
+                    <img src="assets/images/logo.png" alt="novasolution-tech - Expert en digitalisation d'entreprise" class="logo" itemprop="logo" width="200" height="60">
                 </div>
             </nav>
             
             <div class="hero-content">
-                <h1 class="hero-title">PASSEZ AU NUMÉRIQUE SEREINEMENT</h1>
-                <p class="hero-subtitle">Nous offrons une gamme complète de services pour transformer vos idées en solutions numériques</p>
+                <h1 class="hero-title" itemprop="headline">PASSEZ AU NUMÉRIQUE SEREINEMENT</h1>
+                <p class="hero-subtitle" itemprop="description">Nous offrons une gamme complète de services pour transformer vos idées en solutions numériques</p>
                 
                 <div class="services-grid">
-                    <div class="service-card">
+                    <div class="service-card" itemscope itemtype="https://schema.org/Service">
                         <div class="service-icon">💻</div>
-                        <h3>Web & Mobile</h3>
+                        <h3 itemprop="name">Web & Mobile</h3>
+                        <meta itemprop="serviceType" content="Développement Web et Mobile">
                     </div>
-                    <div class="service-card">
+                    <div class="service-card" itemscope itemtype="https://schema.org/Service">
                         <div class="service-icon">⚙️</div>
-                        <h3>Automatisation Métier</h3>
+                        <h3 itemprop="name">Automatisation Métier</h3>
+                        <meta itemprop="serviceType" content="Automatisation des Processus Métier">
                     </div>
-                    <div class="service-card">
+                    <div class="service-card" itemscope itemtype="https://schema.org/Service">
                         <div class="service-icon">📊</div>
-                        <h3>Gestion Intégrée</h3>
+                        <h3 itemprop="name">Gestion Intégrée</h3>
+                        <meta itemprop="serviceType" content="Solutions de Gestion Intégrées">
                     </div>
-                    <div class="service-card">
+                    <div class="service-card" itemscope itemtype="https://schema.org/Service">
                         <div class="service-icon">🎯</div>
-                        <h3>Marketing Digital</h3>
+                        <h3 itemprop="name">Marketing Digital</h3>
+                        <meta itemprop="serviceType" content="Marketing Digital">
                     </div>
-                    <div class="service-card">
+                    <div class="service-card" itemscope itemtype="https://schema.org/Service">
                         <div class="service-icon">💡</div>
-                        <h3>Conseil & Stratégie</h3>
+                        <h3 itemprop="name">Conseil & Stratégie</h3>
+                        <meta itemprop="serviceType" content="Conseil en Stratégie Digitale">
                     </div>
                 </div>
             </div>
         </div>
     </header>
 
-    <!-- Services Section -->
-    <section class="services-section">
-        <div class="container">
-            <h2 class="section-title">Nos services</h2>
-            <div class="services-detail-grid">
-                <div class="service-detail-card">
-                    <h3>DÉVELOPPEMENT WEB & MOBILE SUR MESURE</h3>
-                    <p>Applications web et mobiles personnalisées pour répondre à vos besoins spécifiques.</p>
-                </div>
-                <div class="service-detail-card">
-                    <h3>AUTOMATISATION & DIGITALISATION DES PROCESSUS MÉTIER</h3>
-                    <p>Optimisez vos processus métier grâce à nos solutions d'automatisation intelligentes.</p>
-                </div>
-                <div class="service-detail-card">
-                    <h3>SOLUTIONS DE GESTION & SYSTÈMES INTÉGRÉS</h3>
-                    <p>Des systèmes de gestion complets qui s'intègrent parfaitement à votre écosystème.</p>
-                </div>
-                <div class="service-detail-card">
-                    <h3>MARKETING DIGITAL & VISIBILITÉ</h3>
-                    <p>Augmentez votre visibilité en ligne avec nos stratégies de marketing digital sur mesure.</p>
-                </div>
-                <div class="service-detail-card">
-                    <h3>CONSEIL & ACCOMPAGNEMENT</h3>
-                    <p>Notre expertise à votre service pour guider votre transformation digitale.</p>
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        <!-- Services Section -->
+        <section class="services-section" aria-labelledby="services-title">
+            <div class="container">
+                <h2 id="services-title" class="section-title">Nos services de digitalisation</h2>
+                <div class="services-detail-grid">
+                    <article class="service-detail-card" itemscope itemtype="https://schema.org/Service">
+                        <h3 itemprop="name">DÉVELOPPEMENT WEB & MOBILE SUR MESURE</h3>
+                        <p itemprop="description">Applications web et mobiles personnalisées pour répondre à vos besoins spécifiques. Création de sites vitrines, e-commerce et applications sur mesure.</p>
+                        <meta itemprop="serviceType" content="Développement Web">
+                    </article>
+                    <article class="service-detail-card" itemscope itemtype="https://schema.org/Service">
+                        <h3 itemprop="name">AUTOMATISATION & DIGITALISATION DES PROCESSUS MÉTIER</h3>
+                        <p itemprop="description">Optimisez vos processus métier grâce à nos solutions d'automatisation intelligentes. Gain de temps et réduction des erreurs humaines.</p>
+                        <meta itemprop="serviceType" content="Automatisation Processus">
+                    </article>
+                    <article class="service-detail-card" itemscope itemtype="https://schema.org/Service">
+                        <h3 itemprop="name">SOLUTIONS DE GESTION & SYSTÈMES INTÉGRÉS</h3>
+                        <p itemprop="description">Des systèmes de gestion complets qui s'intègrent parfaitement à votre écosystème. CRM, ERP et outils de gestion personnalisés.</p>
+                        <meta itemprop="serviceType" content="Solutions de Gestion">
+                    </article>
+                    <article class="service-detail-card" itemscope itemtype="https://schema.org/Service">
+                        <h3 itemprop="name">MARKETING DIGITAL & VISIBILITÉ</h3>
+                        <p itemprop="description">Augmentez votre visibilité en ligne avec nos stratégies de marketing digital sur mesure. SEO, réseaux sociaux et publicités en ligne.</p>
+                        <meta itemprop="serviceType" content="Marketing Digital">
+                    </article>
+                    <article class="service-detail-card" itemscope itemtype="https://schema.org/Service">
+                        <h3 itemprop="name">CONSEIL & ACCOMPAGNEMENT</h3>
+                        <p itemprop="description">Notre expertise à votre service pour guider votre transformation digitale. Audit, stratégie et accompagnement personnalisé.</p>
+                        <meta itemprop="serviceType" content="Conseil Digital">
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- CTA Section -->
-    <section class="cta-section">
-        <div class="container">
-            <h2 class="cta-title">Prêt à transformer vos idées en solutions digitales ?</h2>
-            <button class="cta-button" onclick="scrollToContact()">Commencer maintenant</button>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="about-section">
-        <div class="container">
-            <h2 class="section-title">Qui sommes-nous?</h2>
-            <div class="about-content">
-                <p>
-                    NovaSolution est une startup spécialisée dans la digitalisation et la transformation numérique des entreprises. 
-                    Nous accompagnons nos clients dans la création de solutions innovantes, intuitives et performantes, adaptées à 
-                    leurs besoins spécifiques. Grâce à notre expertise en développement web et mobile, en analyse de données et en 
-                    optimisation des processus, nous accélérons votre réussite et maximisons votre efficacité.
-                </p>
+        <!-- CTA Section -->
+        <section class="cta-section" aria-labelledby="cta-title">
+            <div class="container">
+                <h2 id="cta-title" class="cta-title">Prêt à transformer vos idées en solutions digitales ?</h2>
+                <button class="cta-button" onclick="scrollToContact()" aria-label="Contactez novasolution-tech pour commencer votre projet">Commencer maintenant</button>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section class="contact-section" id="contact">
-        <div class="container">
-            <h2 class="section-title">CONTACTEZ NOUS</h2>
-            <div class="contact-grid">
-                <div class="contact-card">
-                    <div class="contact-icon">📞</div>
-                    <h3>Téléphone</h3>
-                    <p>(+237) 698 42 36 62</p>
-                    <p>659 23 67 02</p>
-                    <p>692 48 37 09</p>
-                </div>
-                <div class="contact-card">
-                    <div class="contact-icon">✉️</div>
-                    <h3>Email</h3>
-                    <p>novasolutiontech5@gmail.com</p>
+        <!-- About Section -->
+        <section class="about-section" aria-labelledby="about-title">
+            <div class="container">
+                <h2 id="about-title" class="section-title">Expert en digitalisation d'entreprise au Cameroun</h2>
+                <div class="about-content">
+                    <p itemprop="description">
+                        <strong>novasolution-tech</strong> est une startup spécialisée dans la <strong>digitalisation et la transformation numérique</strong> des entreprises au Cameroun. 
+                        Nous accompagnons nos clients dans la création de solutions innovantes, intuitives et performantes, adaptées à 
+                        leurs besoins spécifiques. Grâce à notre expertise en <strong>développement web et mobile</strong>, en analyse de données et en 
+                        optimisation des processus, nous accélérons votre réussite et maximisons votre efficacité.
+                    </p>
                 </div>
             </div>
-            
-            <!-- Logo Company -->
-            <div class="company-logo">
-                <!-- REMPLACER PAR VOTRE LOGO -->
-                <img src="assets/images/logo.png" alt="NovaSolution" class="logo-large">
-                <h3>NovaSolution</h3>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact" aria-labelledby="contact-title" itemscope itemtype="https://schema.org/ContactPoint">
+            <div class="container">
+                <h2 id="contact-title" class="section-title">Contactez notre agence de digitalisation</h2>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>Téléphone</h3>
+                        <p itemprop="telephone"><a href="tel:+237698423662">(+237) 698 42 36 62</a></p>
+                        <p itemprop="telephone"><a href="tel:+237659236702">659 23 67 02</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">✉️</div>
+                        <h3>Email</h3>
+                        <p itemprop="email"><a href="mailto:novasolution-tech5@gmail.com">novasolution-tech5@gmail.com</a></p>
+                    </div>
+                </div>
+                
+                <!-- Local Business Info -->
+                <div class="company-logo" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                    <img src="assets/images/logo.png" alt="novasolution-tech - Agence de digitalisation Cameroun" class="logo-large" width="120" height="120">
+                    <h3>novasolution-tech</h3>
+                    <p><strong>Digitalisation d'entreprise - Cameroun</strong></p>
+                    <meta itemprop="addressCountry" content="CM">
+                    <meta itemprop="addressLocality" content="Cameroun">
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
-    <footer class="footer">
+    <footer class="footer" role="contentinfo">
         <div class="container">
-            <p>&copy; <span id="current-year"></span> NovaSolution. Tous droits réservés.</p>
+            <p>&copy; <span id="current-year"></span> novasolution-tech - Tous droits réservés. | <strong>Digitalisation d'entreprise au Cameroun</strong></p>
         </div>
     </footer>
+
+    <!-- Schema.org Breadcrumb -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "https://novasolution-tech.web.app"
+            },
+            {
+                "@type": "ListItem", 
+                "position": 2,
+                "name": "Services Digitalisation",
+                "item": "https://novasolution-tech.web.app#services"
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Contact",
+                "item": "https://novasolution-tech.web.app#contact"
+            }
+        ]
+    }
+    </script>
 
     <script src="script.js"></script>
 </body>
